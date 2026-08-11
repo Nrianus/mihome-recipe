@@ -1,0 +1,4 @@
+interface:
+  display_name: "MiHome Recipe"
+  short_description: "读取菜谱，用内嵌萌系字体和Mehome页眉自动打印"
+  default_prompt: "Use $mihome-recipe to read this recipe link, produce a concise Chinese recipe, and print it automatically."

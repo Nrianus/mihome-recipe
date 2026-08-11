@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+agent_config.toml
+*.escpos
+assets/mihome-logo.png

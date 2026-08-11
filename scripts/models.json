@@ -1,0 +1,19 @@
+{
+  "default_model": "doubao-vision",
+  "models": {
+    "doubao-vision": {
+      "model": "doubao-seed-1-6-vision-250815",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "api_type": "responses",
+      "api_key_env": "ARK_API_KEY",
+      "supports_video": false
+    },
+    "gpt-4o": {
+      "model": "gpt-4o",
+      "base_url": "https://api.openai.com/v1",
+      "api_type": "responses",
+      "api_key_env": "OPENAI_API_KEY",
+      "supports_video": false
+    }
+  }
+}

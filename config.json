@@ -1,0 +1,17 @@
+{
+  "printer_host": "192.168.31.5",
+  "printer_port": 9100,
+  "cups_queue": "Dark_Scale_Receipt",
+  "paper_width_dots": 576,
+  "socket_timeout_seconds": 10,
+  "auto_print": true,
+  "body_font_path": "assets/fonts/PingFangMengMengDa.ttf",
+  "title_font_path": "assets/fonts/PingFangMengMengDa.ttf",
+  "body_font_index": 0,
+  "title_font_index": 0,
+  "body_font_size": 39,
+  "title_font_size": 55,
+  "logo_path": "assets/mihome-logo-blue.png",
+  "logo_height_dots": 117,
+  "logo_gap_dots": 10
+}
